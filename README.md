@@ -129,7 +129,7 @@ Make sure you have installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/mern-file-sharing-app.git
+git clone https://github.com/ajinkya029/mern-file-sharing-app.git
 ```
 
 ### 2. Navigate to Project Directory
